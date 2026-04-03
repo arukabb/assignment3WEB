@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aruzhan Bekbolat - Assignment 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="hero">
+      <p class="eyebrow">Web Technologies</p>
+      <h1>Assignment 3: Flexbox and Grid</h1>
+      <p class="hero-text">
+        My name is Aruzhan Bekbolat from group DJ-2503. This page shows all required tasks from
+        the lecture in a simple way using Flexbox and CSS Grid.
+      </p>
+    </header>
+
+    <main class="content">
+      <section class="task-section" id="task-0">
+        <div class="section-heading">
+          <p class="section-label">Part 1. Flexbox</p>
+          <h2>Task 0. Navigation Bar</h2>
+          <p>
+            This header uses <code>display: flex</code>. The logo stays on the left, the links stay
+            on the right, and all items are centered in one line.
+          </p>
+        </div>
+
+        <header class="demo-navbar">
+          <div class="demo-logo">Aruzhan Bekbolat</div>
+          <nav aria-label="Main navigation">
+            <ul class="demo-nav-links">
+              <li><a href="#task-0">Home</a></li>
+              <li><a href="#task-1">Cards</a></li>
+              <li><a href="#task-2">Grid</a></li>
+              <li><a href="#task-4">Portfolio</a></li>
+            </ul>
+          </nav>
+        </header>
+      </section>
+
+      <section class="task-section" id="task-1">
+        <div class="section-heading">
+          <p class="section-label">Part 1. Flexbox</p>
+          <h2>Task 1. Card Row</h2>
+          <p>
+            This section shows three cards in one row. Flexbox keeps the cards in a neat line and
+            helps make them look equal in height.
+          </p>
+        </div>
+
+        <div class="cards-row">
+          <article class="info-card">
+            <img src="images/profile.jpg" alt="First card image">
+            <div class="card-body">
+              <h3>Card One</h3>
+              <p>
+                This card has an image, a title, a short text, and a button.
+              </p>
+              <a href="#task-4" class="card-button">Read More</a>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <img src="images/profile-2.jpg" alt="Second card image">
+            <div class="card-body">
+              <h3>Card Two</h3>
+              <p>
+                Flexbox adds space between the cards and keeps the layout simple.
+              </p>
+              <a href="#task-4" class="card-button">Read More</a>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <img src="images/profile-3.jpg" alt="Third card image">
+            <div class="card-body">
+              <h3>Card Three</h3>
+              <p>
+                The hover effect makes the card move a little when the mouse is over it.
+              </p>
+              <a href="#task-4" class="card-button">Read More</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="task-section" id="task-2">
+        <div class="section-heading">
+          <p class="section-label">Part 2. Grid System</p>
+          <h2>Task 2. Page Layout with Grid Areas</h2>
+          <p>
+            This layout uses <code>display: grid</code> with rows, columns, and named areas. It
+            places the header, sidebar, main content, and footer in the correct positions.
+          </p>
+        </div>
+
+        <div class="grid-areas-demo">
+          <div class="area-header">Header</div>
+          <aside class="area-sidebar">
+            <h3>Sidebar</h3>
+            <p>This is the left sidebar area.</p>
+          </aside>
+          <div class="area-main">
+            <h3>Main Content</h3>
+            <p>
+              This is the main content area. It is wider because the grid uses
+              <code>1fr 2fr</code>.
+            </p>
+          </div>
+          <div class="area-footer">Footer</div>
+        </div>
+      </section>
+
+      <section class="task-section" id="task-3">
+        <div class="section-heading">
+          <p class="section-label">Part 2. Grid System</p>
+          <h2>Task 3. Image Gallery</h2>
+          <p>
+            This gallery uses CSS Grid with three equal columns. It also has gaps between the
+            images and a caption that appears on hover.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/profile.jpg" alt="Gallery image 1">
+            <figcaption>Gallery Image 1</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile-2.jpg" alt="Gallery image 2">
+            <figcaption>Gallery Image 2</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile-3.jpg" alt="Gallery image 3">
+            <figcaption>Gallery Image 3</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile-4.jpg" alt="Gallery image 4">
+            <figcaption>Gallery Image 4</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile.jpg" alt="Gallery image 5">
+            <figcaption>Gallery Image 5</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile-2.jpg" alt="Gallery image 6">
+            <figcaption>Gallery Image 6</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile-3.jpg" alt="Gallery image 7">
+            <figcaption>Gallery Image 7</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile-4.jpg" alt="Gallery image 8">
+            <figcaption>Gallery Image 8</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/profile.jpg" alt="Gallery image 9">
+            <figcaption>Gallery Image 9</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="task-section" id="task-4">
+        <div class="section-heading">
+          <p class="section-label">Part 3. Combining Flexbox and Grid</p>
+          <h2>Task 4. Portfolio Page</h2>
+          <p>
+            In this final part, the header uses Flexbox, the page layout uses Grid, and the
+            project cards also use Flexbox inside.
+          </p>
+        </div>
+
+        <section class="portfolio-layout">
+          <header class="portfolio-header">
+            <div>
+              <p class="portfolio-small">Student Portfolio</p>
+              <h3>Aruzhan Bekbolat</h3>
+            </div>
+            <nav aria-label="Portfolio navigation">
+              <ul class="portfolio-nav">
+                <li><a href="#task-0">Home</a></li>
+                <li><a href="#task-1">Projects</a></li>
+                <li><a href="#task-2">Layout</a></li>
+                <li><a href="#task-3">Gallery</a></li>
+              </ul>
+            </nav>
+          </header>
+
+          <div class="portfolio-projects">
+            <h3>Projects Area</h3>
+
+            <article class="project-card">
+              <img src="images/profile-2.jpg" alt="First project preview">
+              <div class="project-text">
+                <h4>Project One</h4>
+                <p>
+                  This project card has an image, text, and a button in one flexible layout.
+                </p>
+                <a href="#task-1" class="card-button">View Project</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img src="images/profile-4.jpg" alt="Second project preview">
+              <div class="project-text">
+                <h4>Project Two</h4>
+                <p>
+                  This part shows how Grid and Flexbox can work together on one page.
+                </p>
+                <a href="#task-2" class="card-button">View Project</a>
+              </div>
+            </article>
+          </div>
+
+          <aside class="portfolio-sidebar">
+            <h3>Info Sidebar</h3>
+            <p>
+              Name: Aruzhan Bekbolat
+            </p>
+            <p>
+              Group: DJ-2503
+            </p>
+            <p>
+              This block is on the right side of the grid and works as the sidebar area.
+            </p>
+          </aside>
+
+          <footer class="portfolio-footer">
+            <p>Footer: Assignment 3 completed with Flexbox and Grid.</p>
+          </footer>
+        </section>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
